@@ -11,4 +11,12 @@
 
 [View merged PR #2](https://github.com/ShubhamJain-23/CISOforAgents/pull/2)
 
+GoGraphCtx
+
+Corrected the resolution tier count from 8 to 9 across project documentation.
+
+PR #95 — Merged into staging.
+
+Contributed as part of SWoC 2027.
+
 
