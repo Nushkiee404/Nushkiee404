@@ -1,22 +1,28 @@
-## Hi there 👋
-
 ## Open Source Contributions
 
-### CISOforAgents
-**Contributor | Merged PR**
+### [CISOforAgents](https://github.com/ShubhamJain-23/CISOforAgents)
 
-- Fixed a security verification issue involving invalid CVSS and framework-mapping metadata.
+**Role:** Contributor · **Status:** Merged
+
+- Fixed security verification issues involving invalid CVSS and framework-mapping metadata.
 - Strengthened finding confirmation checks.
 - Added regression tests to prevent invalid findings from being marked as confirmed.
 
-[View merged PR #2](https://github.com/ShubhamJain-23/CISOforAgents/pull/2)
+[View PR #2 →](https://github.com/ShubhamJain-23/CISOforAgents/pull/2)
 
-GoGraphCtx
+---
 
-Corrected the resolution tier count from 8 to 9 across project documentation.
+### [GoGraphCtx](https://github.com/roshankumar0036singh/gographctx)
 
-PR #95 — Merged into staging.
+**Role:** Contributor · **Status:** Merged
 
-Contributed as part of SWoC 2027.
+- Corrected the resolution tier count from 8 to 9 across project documentation.
+- Updated the architecture documentation to reflect the correct resolution hierarchy.
+
+[View PR #95 →](https://github.com/roshankumar0036singh/gographctx/pull/95)
+
+---
+
+**Program:** Social Winter of Code (SWoC) 2027
 
 
