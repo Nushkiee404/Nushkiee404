@@ -23,6 +23,15 @@
 
 ---
 
+### [Gopher](https://github.com/pyarchana/gopher)
+
+**Role:** Contributor · **Status:** Merged
+
+- Fixed case-sensitive priority directory matching so mixed-case paths are handled consistently.
+- Added a regression test covering mixed-case directory paths.
+
+[View PR #29 →](https://github.com/pyarchana/gopher/pull/29)
+
+---
+
 **Program:** Social Winter of Code (SWoC) 2027
-
-
